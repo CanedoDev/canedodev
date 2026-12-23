@@ -16,19 +16,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const menuButton = document.querySelector('.hamburguer');
   const menu = document.getElementById('navMenu');
-  const closeButton = menu.querySelector('.nav-menu-close');
-  const lastLink = Array.from(menu.querySelectorAll('a')).at(-1);
+  const menuLinks = menu ? Array.from(menu.querySelectorAll('a')) : [];
+  const firstLink = menuLinks[0];
 
-  function toggleMenu(open, returnFocus = false) {
-    menuButton.setAttribute('aria-expanded', String(open));
-    menu.inert = !open;
-    menu.classList.toggle('is-open', open);
-    if (open) closeButton.focus({ preventScroll: true });
-    if (returnFocus) menuButton.focus({ preventScroll: true });
+  function syncMenuLabel(open) {
+    const isEn = document.documentElement.lang === 'en';
+    menuButton.setAttribute('aria-label', open ? (isEn ? 'Close menu' : 'Fechar menu') : (isEn ? 'Open menu' : 'Abrir menu'));
   }
 
-  menuButton.addEventListener('click', () => toggleMenu(true));
-  closeButton.addEventListener('click', () => toggleMenu(false, true));
+  function toggleMenu(open, returnFocus = false) {
+    menuButton.classList.toggle('active', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    syncMenuLabel(open);
+    menu.inert = !open;
+    menu.classList.toggle('is-open', open);
+    if (open) firstLink?.focus({ preventScroll: true });
+    if (!open && returnFocus) menuButton.focus({ preventScroll: true });
+  }
+
+  menuButton.addEventListener('click', () => {
+    const nextOpen = menu.inert;
+    toggleMenu(nextOpen, !nextOpen);
+  });
 
   menu.addEventListener('click', event => {
     const link = event.target.closest('a');
@@ -51,23 +60,39 @@ document.addEventListener('DOMContentLoaded', () => {
     if (event.key === 'Escape') {
       event.preventDefault();
       toggleMenu(false, true);
+      return;
     }
 
     if (event.key === 'Tab') {
+      const focusables = [menuButton, ...menuLinks].filter(Boolean);
+      const firstFocusable = focusables[0];
+      const lastFocusable = focusables.at(-1);
       const active = document.activeElement;
-      const boundary = event.shiftKey ? closeButton : lastLink;
-      if (active === boundary || !menu.contains(active)) {
+      const boundary = event.shiftKey ? firstFocusable : lastFocusable;
+      if (active === boundary || !focusables.includes(active)) {
         event.preventDefault();
-        (event.shiftKey ? lastLink : closeButton).focus();
+        (event.shiftKey ? lastFocusable : firstFocusable)?.focus();
       }
     }
   });
 
+  const clearHeroPending = () => {
+    if (window.__heroAnimTimer) {
+      clearTimeout(window.__heroAnimTimer);
+      window.__heroAnimTimer = 0;
+    }
+    document.documentElement.classList.remove('hero-anim-pending');
+  };
+
   const { gsap, ScrollTrigger, SplitText } = window;
-  if (!gsap) return;
+  if (!gsap) {
+    clearHeroPending();
+    return;
+  }
   document.documentElement.style.scrollBehavior = 'auto';
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion) clearHeroPending();
   const isCoarsePointer = window.matchMedia("(pointer: coarse)").matches;
 
   document.addEventListener('click', (event) => {
@@ -396,19 +421,34 @@ document.addEventListener('DOMContentLoaded', () => {
 
   gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', async context => {
     await document.fonts.ready;
-    if (context.isReverted) return;
+    if (context.isReverted) {
+      clearHeroPending();
+      return;
+    }
 
     context.add(() => {
       const desktop = window.matchMedia('(min-width: 769px)').matches;
-      const entry = gsap.timeline();
-      entry.from('.hero-fundo', { opacity: 0.5, duration: 0.6 })
-        .from('.header', { opacity: 0.5, duration: 0.6, ease: 'power3.out' }, desktop ? '-=0.3' : '>');
-      if (SplitText && desktop) {
-        const brand = SplitText.create('.split-logo', { type: 'chars' });
-        entry.from(brand.chars, { opacity: 0, y: -20, duration: 0.5, stagger: 0.03, ease: 'power2.out' }, '<');
+      if (document.documentElement.classList.contains('hero-anim-pending')) {
+        const brand = SplitText && desktop ? SplitText.create('.split-logo', { type: 'chars' }) : null;
+  
+        gsap.set('.hero-fundo, .header', { opacity: 0.5 });
+        gsap.set('.heroH1', { y: desktop ? -80 : -40, scale: desktop ? 8 : 2, opacity: 0 });
+        gsap.set('.heroP, .hero-btn', { opacity: 0, y: 10 });
+        gsap.set('.split-logo', { opacity: 1 });
+        if (brand) {
+          gsap.set(brand.chars, { opacity: 0, y: -20 });
+        }
+        clearHeroPending();
+  
+        const entry = gsap.timeline();
+        entry.to('.hero-fundo', { opacity: 1, duration: 0.6 })
+          .to('.header', { opacity: 1, duration: 0.6, ease: 'power3.out' }, desktop ? '-=0.3' : '>');
+        if (brand) {
+          entry.to(brand.chars, { opacity: 1, y: 0, duration: 0.5, stagger: 0.03, ease: 'power2.out' }, '<');
+        }
+        entry.to('.heroH1', { y: 0, scale: 1, opacity: 1, duration: 0.7, ease: 'power3.inOut' })
+          .to('.heroP, .hero-btn', { opacity: 1, y: 0, duration: 0.5, ease: 'power3.inOut', stagger: 0.08 }, '-=0.3');
       }
-      entry.from('.heroH1', { y: desktop ? -80 : -40, scale: desktop ? 8 : 2, opacity: 0, duration: 0.7, ease: 'power3.inOut' })
-        .from('.heroP, .hero-btn', { opacity: 0, y: 10, duration: 0.5, ease: 'power3.inOut', stagger: 0.08 }, '-=0.3');
 
       if (ScrollTrigger) {
         if (SplitText) {

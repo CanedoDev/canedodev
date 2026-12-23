@@ -7,6 +7,14 @@
     <meta name="description" content="Portfólio técnico de Enzo Canedo. Sistemas web, arquitetura, código e sites selecionados." data-en-content="Enzo Canedo’s technical portfolio. Web systems, architecture, source code and selected websites.">
     <meta name="theme-color" content="#07090E">
     <title>Enzo Canedo · CanedoDev</title>
+    <script>
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('hero-anim-pending');
+            window.__heroAnimTimer = setTimeout(function () {
+                document.documentElement.classList.remove('hero-anim-pending');
+            }, 2500);
+        }
+    </script>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="canedodev.css">
     <link rel="preload" href="assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
@@ -62,11 +70,10 @@
     </header>
 
     <nav class="nav-menu" id="navMenu" aria-label="Navegação principal" data-en-aria="Main navigation" inert>
-        <button class="nav-menu-close" type="button" data-en="Close menu">Fechar menu</button>
         <div class="img-logo"><img src="assets/img/canedo-portrait.jpg" alt="" width="96" height="96"></div>
         <h3><a href="#home">CanedoDev</a></h3>
         <ul>
-            <li><a href="#portfolio" class="btn menu-btn"><span data-en="Portfolio">Portfólio</span></a></li>
+            <li><a href="#portfolio" class="btn menu-btn"><span data-en="Portfolio">Portifólio</span></a></li>
             <li><a href="#como-trabalho" class="btn menu-btn"><span data-en="How I work">Como eu trabalho</span></a></li>
             <li><a href="#contato" class="btn menu-btn"><span data-en="Contact">Contato</span></a></li>
         </ul>
@@ -87,7 +94,7 @@
         <section id="portfolio" class="projetos dev-section" aria-labelledby="portfolio-titulo" tabindex="-1">
             <div class="projetos-fundo fundo">
                 <div class="projetos-titulo">
-                    <h2 id="portfolio-titulo"><img class="seta" src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt=""><span class="split-h2" data-en="Portfolio">Portfólio</span></h2>
+                    <h2 id="portfolio-titulo"><img class="seta" src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt=""><span class="split-h2" data-en="Portfolio">Portifólio</span></h2>
                 </div>
                 <div class="projetos-grid dev-project-grid">
                     <article class="projeto-card projeto-card--case dev-project">
@@ -142,7 +149,7 @@
             </div>
         </section>
 
-<section class="about-enzo" id="sobre-mim" aria-labelledby="sobre-mim-titulo"><p class="about-kicker" data-en="— ABOUT">— SOBRE</p><h2 id="sobre-mim-titulo" class="about-title" data-en="HELLO, NICE TO MEET YOU!">OI, PRAZER!</h2><div class="about-portrait" data-reveal-portrait><img src="assets/img/canedo-portrait.jpg" alt="Retrato em preto e branco de Enzo Canedo" width="900" height="1200" loading="lazy"><div class="about-shutters" aria-hidden="true"></div><h2 class="about-name">ENZO CANEDO.</h2></div><p class="about-hint" data-en="TOUCH OR MOVE TO REVEAL">TOQUE OU MOVA PARA REVELAR</p><div class="about-copy"><p class="about-lead" data-en="I think like a restless developer. I look beyond the obvious, and that curiosity led me to interfaces, systems, and connecting business rules to what people need to do.">Penso como um desenvolvedor inquieto. Tento enxergar além do óbvio, e essa inquietude me levou às interfaces, aos sistemas e a conectar regras de negócio ao que as pessoas precisam fazer.</p><div class="about-details"><p data-en="I work end to end across interfaces, APIs, and databases. I also professionally orchestrate AI agents and versioned skills, with QA and delivery grounded in real scenarios.">Atuo de ponta a ponta em interfaces, APIs e bancos de dados. Também orquestro profissionalmente agentes de IA e skills versionadas, com QA e entrega ancorados em cenários reais.</p><div class="about-actions"><a class="btn btn-port" href="https://wa.link/8yxkuj" target="_blank" rel="noopener"><span data-en="WHATSAPP ↗">WHATSAPP ↗</span></a><a class="btn btn-port" href="mailto:canedodeveloper@gmail.com"><span data-en="E-MAIL ↗">E-MAIL ↗</span></a></div></div></div></section>
+<section class="about-enzo" id="sobre-mim" aria-labelledby="sobre-mim-titulo"><p class="about-kicker" data-en="— ABOUT">— SOBRE</p><h2 id="sobre-mim-titulo" class="about-title" data-en="HELLO, NICE TO MEET YOU!">OI, PRAZER!</h2><div class="about-portrait" data-reveal-portrait><img src="assets/img/canedo-portrait.jpg" alt="Retrato em preto e branco de Enzo Canedo" width="900" height="1200" loading="lazy"><h2 class="about-name">ENZO CANEDO.</h2></div><div class="about-copy"><p class="about-lead" data-en="I’m Enzo Canedo, a full-stack web developer and Software Engineering student. I design interfaces and build responsive websites and web applications, from prototype to launch.">Sou Enzo Canedo, desenvolvedor web full stack e estudante de Engenharia de Software. Projeto interfaces e construo sites responsivos e aplicações web, do protótipo à publicação.</p><div class="about-details"><p data-en="I work end to end across interfaces, APIs, and databases. I also professionally orchestrate AI agents and versioned skills, with QA and delivery grounded in real scenarios.">Atuo de ponta a ponta em interfaces, APIs e bancos de dados. Também orquestro profissionalmente agentes de IA e skills versionadas, com QA e entrega ancorados em cenários reais.</p><div class="about-actions"><a class="btn btn-port" href="https://wa.link/8yxkuj" target="_blank" rel="noopener"><span data-en="WHATSAPP ↗">WHATSAPP ↗</span></a><a class="btn btn-port" href="mailto:canedodeveloper@gmail.com"><span data-en="E-MAIL ↗">E-MAIL ↗</span></a></div></div></div></section>
         <div class="div-pai dev-flow">
             <section id="como-trabalho" class="servicos" aria-labelledby="metodo-titulo" tabindex="-1">
                 <div class="servicos-fundo fundo">

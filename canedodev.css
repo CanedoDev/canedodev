@@ -17,11 +17,42 @@ html {
     transform: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    html.hero-anim-pending .canedodev-home .hero-fundo,
+    html.hero-anim-pending .canedodev-home .header {
+        opacity: 0.5;
+    }
+
+    html.hero-anim-pending .canedodev-home .heroH1 {
+        opacity: 0;
+        transform: translateY(-80px) scale(8);
+    }
+
+    html.hero-anim-pending .canedodev-home .heroP,
+    html.hero-anim-pending .canedodev-home .hero-btn {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 769px) {
+    html.hero-anim-pending .canedodev-home .split-logo {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 768px) {
+    html.hero-anim-pending .canedodev-home .heroH1 {
+        transform: translateY(-40px) scale(2);
+    }
+}
+
 .canedodev-home .hero-content {
     overflow: clip;
 }
 
 .canedodev-home div.header {
+    z-index: 1002;
     background: linear-gradient(to bottom, rgba(7, 9, 14, 0.34) 0%, rgba(7, 9, 14, 0.14) 54%, rgba(7, 9, 14, 0) 100%);
     transition: background 0.3s ease;
 }
@@ -52,14 +83,42 @@ html {
     cursor: pointer;
     background: transparent;
     border: 0;
+    min-width: 44px;
     min-height: 44px;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 5px;
+    padding: 10px 0 10px 10px;
+}
+
+.header-dir .hamburguer span {
+    margin-top: 0;
+    transform-origin: center;
+}
+
+.header-dir .hamburguer.active span:nth-child(1) {
+    width: 54px;
+    transform: translateY(4px) rotate(45deg);
+    background-color: #f4f5fa;
+}
+
+.header-dir .hamburguer.active span:nth-child(2) {
+    width: 54px;
+    transform: translateY(-4px) rotate(-45deg);
+    background-color: #f4f5fa;
+}
+
+.header-dir .hamburguer.active:hover span {
+    background-color: #f7499f;
 }
 
 .nav-menu {
     width: min(24rem, 100%);
     justify-content: safe center;
     gap: 18px;
-    padding: 76px 20px 28px;
+    padding: 88px 20px 28px;
     background: #07090E;
     color: #f4f5fa;
     border-left-color: #f7499f50;
@@ -88,27 +147,12 @@ html {
     color: inherit;
 }
 
-.nav-menu .nav-menu-close,
 .nav-menu ul li a {
     min-height: 44px;
     color: inherit;
     background: #16101c;
     border: 1px solid #f7499f80;
     border-radius: 999px;
-}
-
-.nav-menu .nav-menu-close {
-    position: absolute;
-    inset-block-start: 16px;
-    inset-inline-end: 20px;
-    padding: 8px 14px;
-    font: inherit;
-    font-size: 0.875rem;
-    cursor: pointer;
-}
-
-.nav-menu .nav-menu-close:hover {
-    border-color: #f7499f;
 }
 
 .nav-menu .btn-ink {
@@ -314,6 +358,12 @@ html {
         padding-bottom: 28px;
     }
 
+    .header-dir .hamburguer:hover span:nth-child(1),
+    .header-dir .hamburguer.active span:nth-child(1),
+    .header-dir .hamburguer.active span:nth-child(2) {
+        width: 42px;
+    }
+
     .nav-menu {
         width: 100%;
     }
@@ -503,3 +553,7 @@ html,body{overflow-x:clip}
 @media(min-width:641px){.about-enzo.is-english .about-title{font-size:clamp(3rem,6.5vw,6rem);letter-spacing:-.065em}}
 
 
+
+/* Composi??o do retrato e nome */
+.about-portrait{overflow:visible}.about-portrait>img{opacity:1}.about-name{inset-inline:auto;left:50%;bottom:0;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 2.3rem);white-space:nowrap;font-size:clamp(2rem,7vw,6rem)}.about-title{font-size:clamp(2.4rem,8vw,8rem)}
+@media(max-width:640px){.about-title{font-size:clamp(2rem,8vw,4rem)}.about-name{font-size:clamp(1.8rem,7vw,3rem)}}
