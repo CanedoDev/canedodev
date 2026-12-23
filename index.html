@@ -1,0 +1,220 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="description" content="Portfólio técnico de Enzo Canedo. Sistemas web, arquitetura, código e sites selecionados." data-en-content="Enzo Canedo’s technical portfolio. Web systems, architecture, source code and selected websites.">
+    <meta name="theme-color" content="#07090E">
+    <title>Enzo Canedo · CanedoDev</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="canedodev.css">
+    <link rel="preload" href="assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap">
+    <link rel="icon" href="assets/img/canedo-portrait.jpg" type="image/jpeg">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
+</head>
+
+<body class="canedodev-home">
+    <a class="skip-link" href="#portfolio" data-en="Skip to portfolio">Pular para o portfólio</a>
+    <header class="hero" id="home" tabindex="-1">
+        <div class="hero-fundo">
+            <div class="header">
+                <div class="header-esq">
+                    <div class="logo">
+                        <a href="#home" class="logo-brand" data-magnetic="0.18">
+                            <span class="logo-avatar">
+                                <img src="assets/img/canedo-portrait.jpg" alt="">
+                                <span class="logo-dot" aria-hidden="true"></span>
+                            </span>
+                            <span class="split-logo">CanedoDev</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="header-dir">
+                    <button type="button" class="language-toggle" aria-label="Alternar para inglês" hidden>
+                        <span class="language-pt" aria-hidden="true">PT</span><span aria-hidden="true">/</span><span class="language-en" aria-hidden="true">EN</span>
+                    </button>
+                    <button class="hamburguer" type="button" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu" data-en-aria="Open menu">
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="txt-hero">
+                    <p class="heroP hero-txt"><span data-en="Full-stack developer">Desenvolvedor full stack</span><br><span data-en="Web systems from business logic to the interface.">Sistemas web da regra de negócio à interface.</span></p>
+                    <h1 class="heroH1 hero-txt">Enzo Canedo</h1>
+                    <div class="hero-actions">
+                        <a href="#portfolio" class="btn btn-port hero-btn">
+                            <span data-en="View portfolio">Ver portfólio</span>
+                            <img src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt="">
+                        </a>
+                        <a href="https://github.com/CanedoDev" class="btn hero-btn">
+                            <span>GitHub</span>
+                            <img src="assets/icons/arrow-top-right-svgrepo-com.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Navegação principal" data-en-aria="Main navigation" inert>
+        <button class="nav-menu-close" type="button" data-en="Close menu">Fechar menu</button>
+        <div class="img-logo"><img src="assets/img/canedo-portrait.jpg" alt="" width="96" height="96"></div>
+        <h3><a href="#home">CanedoDev</a></h3>
+        <ul>
+            <li><a href="#portfolio" class="btn menu-btn"><span data-en="Portfolio">Portfólio</span></a></li>
+            <li><a href="#como-trabalho" class="btn menu-btn"><span data-en="How I work">Como eu trabalho</span></a></li>
+            <li><a href="#contato" class="btn menu-btn"><span data-en="Contact">Contato</span></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="sobre" class="sobre" aria-label="Sobre mim" data-en-aria="About me" tabindex="-1">
+            <div class="sobre-fundo fundo">
+                <div class="sobre-cima">
+                    <p class="sobre-txt-cima"><img class="seta" src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt=""><span data-en="I build software that organizes real operations, from a pizzeria’s orders to a carrier’s routes and finances.">Desenvolvo sistemas que organizam operações reais, dos pedidos de uma pizzaria às rotas e ao financeiro de uma transportadora.</span></p>
+                </div>
+                <div class="sobre-baixo">
+                    <p class="sobre-txt-baixo"><span data-en="I’m Enzo Canedo, a full-stack developer. I work on interfaces, APIs and databases, connecting business rules to what people need to do in the software, with professional AI agent orchestration.">Sou Enzo Canedo, desenvolvedor full stack. Trabalho com interfaces, APIs e bancos de dados, conectando as regras do negócio ao que as pessoas precisam fazer no sistema, com orquestração profissional de agentes de IA.</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="projetos dev-section" aria-labelledby="portfolio-titulo" tabindex="-1">
+            <div class="projetos-fundo fundo">
+                <div class="projetos-titulo">
+                    <h2 id="portfolio-titulo"><img class="seta" src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt=""><span class="split-h2" data-en="Portfolio">Portfólio</span></h2>
+                </div>
+                <div class="projetos-grid dev-project-grid">
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="paginas/mclog-erp.html">
+                            <img src="assets/img/capa-mclog-erp.png" alt="" width="900" height="1200" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Logistics ERP">ERP logístico</span></strong><span>MCLog ERP <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="paginas/erp-canedo.html">
+                            <img src="assets/img/capa-crm-canedo.png" alt="" width="900" height="1200" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Agency ERP &amp; CRM">ERP e CRM próprio</span></strong><span>ERP Canedo <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="paginas/foodops.html">
+                            <img src="assets/img/capa-foodops.png" alt="" width="900" height="1200" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Delivery &amp; FoodOps ERP">ERP gastronômico</span></strong><span><span data-en="FoodOps · In development">FoodOps · Em desenvolvimento</span> <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="paginas/la-bella-pizza.html">
+                            <img src="assets/img/labellaprojeotbanner.webp" alt="" width="483" height="663" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Website and direct ordering">Site e delivery próprio</span></strong><span>La Bella Pizza <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="https://github.com/CanedoDev/login-jwt-node-react-mongodb" target="_blank" rel="noopener">
+                            <img src="assets/img/capa-login-jwt.png" alt="" width="900" height="1200" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Full-stack authentication">Autenticação full stack</span></strong><span>Login JWT <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="https://github.com/CanedoDev/projeto-react---costs" target="_blank" rel="noopener">
+                            <img src="assets/img/capa-costs.png" alt="" width="900" height="1200" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Budget management">Gestão de orçamento</span></strong><span>Costs <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="https://portifolio-matheus-fotografo.vercel.app/" target="_blank" rel="noopener">
+                            <img src="assets/img/capa-matheus-garcia.webp" alt="" width="416" height="571" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Photography portfolio">Portfólio de fotografia</span></strong><span>Matheus Garcia <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                    <article class="projeto-card projeto-card--case dev-project">
+                        <a href="paginas/clarify.html">
+                            <img src="assets/img/clarifyimg.webp" alt="" width="483" height="663" loading="lazy">
+                            <span class="projeto-card-legenda"><strong><span data-en="Web interface">Interface web</span></strong><span>Clarify <span aria-hidden="true">↗</span></span></span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<section class="about-enzo" id="sobre-mim" aria-labelledby="sobre-mim-titulo"><p class="about-kicker" data-en="— ABOUT">— SOBRE</p><h2 id="sobre-mim-titulo" class="about-title" data-en="HELLO, NICE TO MEET YOU!">OI, PRAZER!</h2><div class="about-portrait" data-reveal-portrait><img src="assets/img/canedo-portrait.jpg" alt="Retrato em preto e branco de Enzo Canedo" width="900" height="1200" loading="lazy"><div class="about-shutters" aria-hidden="true"></div><h2 class="about-name">ENZO CANEDO.</h2></div><p class="about-hint" data-en="TOUCH OR MOVE TO REVEAL">TOQUE OU MOVA PARA REVELAR</p><div class="about-copy"><p class="about-lead" data-en="I think like a restless developer. I look beyond the obvious, and that curiosity led me to interfaces, systems, and connecting business rules to what people need to do.">Penso como um desenvolvedor inquieto. Tento enxergar além do óbvio, e essa inquietude me levou às interfaces, aos sistemas e a conectar regras de negócio ao que as pessoas precisam fazer.</p><div class="about-details"><p data-en="I work end to end across interfaces, APIs, and databases. I also professionally orchestrate AI agents and versioned skills, with QA and delivery grounded in real scenarios.">Atuo de ponta a ponta em interfaces, APIs e bancos de dados. Também orquestro profissionalmente agentes de IA e skills versionadas, com QA e entrega ancorados em cenários reais.</p><div class="about-actions"><a class="btn btn-port" href="https://wa.link/8yxkuj" target="_blank" rel="noopener"><span data-en="WHATSAPP ↗">WHATSAPP ↗</span></a><a class="btn btn-port" href="mailto:canedodeveloper@gmail.com"><span data-en="E-MAIL ↗">E-MAIL ↗</span></a></div></div></div></section>
+        <div class="div-pai dev-flow">
+            <section id="como-trabalho" class="servicos" aria-labelledby="metodo-titulo" tabindex="-1">
+                <div class="servicos-fundo fundo">
+                    <div class="servicos-titulo">
+                        <h2 class="h2-servicos" id="metodo-titulo"><img class="seta" src="assets/icons/arrow-bottom-right-svgrepo-com.svg" alt=""><span class="split-h2" data-en="How I work">Como eu trabalho</span></h2>
+                    </div>
+                    <div class="section pin-section">
+                        <div class="content">
+                            <ul class="list" aria-label="Etapas do meu trabalho" data-en-aria="Steps in my process">
+                                <li class="list-child"><a href="#metodo-1">01<span class="sr-only"> · <span data-en="I map the business and structure context">Entendo a operação e estruturo o contexto</span></span></a></li>
+                                <li class="list-child"><a href="#metodo-2">02<span class="sr-only"> · <span data-en="I design architecture and reusable skills">Projeto arquitetura e skills</span></span></a></li>
+                                <li class="list-child"><a href="#metodo-3">03<span class="sr-only"> · <span data-en="I orchestrate specialized AI agents">Orquestro agentes de IA</span></span></a></li>
+                                <li class="list-child"><a href="#metodo-4">04<span aria-hidden="true">✦</span><span class="sr-only"> · <span data-en="I validate with QA and real scenarios">Valido com QA e cenários reais</span></span></a></li>
+                            </ul>
+                            <div class="fill" aria-hidden="true"></div>
+                            <div class="right">
+                                <article class="slide center" id="metodo-1" tabindex="-1">
+                                    <img src="assets/icons/magnifying-glass-svgrepo-com%20(1).svg" alt="" width="180" height="180" loading="lazy">
+                                    <div class="txt-slide">
+                                        <h3><span data-en="I map the business and structure context">Entendo a operação e o contexto</span></h3>
+                                        <p><span data-en="I map real workflows with the people running the operation, spot bottlenecks and turn requirements into canonical context, business rules and clear criteria that guide both the system and AI agents.">Mapeio o fluxo real com quem opera o negócio, identifico gargalos e transformo requisitos em contexto canônico, regras de negócio e critérios claros para orientar o sistema e os agentes de IA.</span></p>
+                                    </div>
+                                </article>
+                                <article class="slide center" id="metodo-2" tabindex="-1">
+                                    <img src="assets/icons/brush-svgrepo-com.svg" alt="" width="180" height="180" loading="lazy">
+                                    <div class="txt-slide">
+                                        <h3><span data-en="I design architecture and reusable skills">Projeto arquitetura e skills</span></h3>
+                                        <p><span data-en="I design interfaces, model databases and define API contracts with React, Node.js and SQL/NoSQL. I build versioned skills and engineering standards so every delivery stays fast, modular and consistent.">Desenho a interface, modelo o banco de dados e defino a API em React, Node.js e SQL/NoSQL. Estruturo skills versionadas e padrões técnicos para acelerar entregas sem abrir mão de arquitetura limpa.</span></p>
+                                    </div>
+                                </article>
+                                <article class="slide center" id="metodo-3" tabindex="-1">
+                                    <img src="assets/icons/rocket-svgrepo-com.svg" alt="" width="180" height="180" loading="lazy">
+                                    <div class="txt-slide">
+                                        <h3><span data-en="I orchestrate specialized AI agents">Orquestro agentes de IA</span></h3>
+                                        <p><span data-en="I break complex projects into focused stages and orchestrate specialized AI agents across research, design, frontend, backend, security and review, driven by custom skills, clear boundaries and objective acceptance criteria.">Divido projetos complexos em etapas fechadas e orquestro agentes de IA especializados em pesquisa, design, frontend, backend, segurança e revisão, guiados por skills próprias, contexto controlado e critérios objetivos de aceite.</span></p>
+                                    </div>
+                                </article>
+                                <article class="slide center" id="metodo-4" tabindex="-1">
+                                    <img src="assets/icons/growth-grow-gardening-plant-svgrepo-com.svg" alt="" width="180" height="180" loading="lazy">
+                                    <div class="txt-slide">
+                                        <h3><span data-en="I validate with QA and real scenarios">Valido com QA e cenários reais</span></h3>
+                                        <p><span data-en="Every delivery goes through independent QA, end-to-end tests of real flows and visual checks on desktop and mobile. Insights from daily use refine both the codebase and the studio’s reusable AI skills.">Cada entrega passa por revisão independente, testes ponta a ponta de fluxos reais e validação visual em desktop e celular. O retorno do uso diário retroalimenta o código e evolui continuamente as skills de IA.</span></p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contato" id="contato" aria-labelledby="contato-titulo" tabindex="-1">
+                <div class="contato-fundo fundo">
+                    <h2 id="contato-titulo" data-en="Get in touch">Contato profissional</h2>
+                    <div class="contato-botoes">
+                        <ul>
+                            <li><a class="btn contato-btn contato-first" href="mailto:canedodeveloper@gmail.com"><span data-en="Email me">Enviar e-mail</span></a></li>
+                            <li><a class="btn contato-btn" href="https://linkedin.com/in/enzocanedo"><span>LinkedIn</span></a></li>
+                            <li><a class="btn contato-btn" href="https://github.com/CanedoDev"><span>GitHub</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script defer src="idioma.js"></script>
+    <script defer src="transicao.js"></script>
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script defer src="gsap.js"></script>
+    <script defer src="sobre-mim.js"></script>
+</body>
+</html>
+
+

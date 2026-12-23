@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="Site e sistema de pedidos para uma pizzaria artesanal de Petrópolis, com cardápio, promoções e fechamento do pedido pelo WhatsApp." data-en-content="A website and ordering system for a pizzeria in Petrópolis, with a digital menu, promotions and WhatsApp checkout.">
+    <title>La Bella Pizza | CanedoDev</title>
+    <link rel="icon" href="../assets/img/canedo-portrait.jpg" type="image/jpeg">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../canedodev.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
+</head>
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Portfólio" data-en-aria="Portfolio">
+            <a class="btn case-back-btn" href="../index.html#portfolio">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-en="Back to portfolio">Voltar ao portfólio</span>
+            </a>
+            <button type="button" class="language-toggle" aria-label="Alternar para inglês" hidden>
+                <span class="language-pt" aria-hidden="true">PT</span><span aria-hidden="true">/</span><span class="language-en" aria-hidden="true">EN</span>
+            </button>
+        </nav>
+
+        <header class="case-intro">
+            <p class="case-category" data-en="Direct Delivery">Delivery Próprio</p>
+            <h1>La Bella Pizza</h1>
+            <p class="case-summary" data-en="A website and ordering system for a pizzeria in Petrópolis, with a digital menu, promotions and WhatsApp checkout.">Site e sistema de pedidos para uma pizzaria artesanal de Petrópolis, com cardápio, promoções e fechamento do pedido pelo WhatsApp.</p>
+        </header>
+
+        <section class="case-video" aria-labelledby="case-video-title">
+            <h2 id="case-video-title" data-en="Watch the project video">Veja o projeto em vídeo</h2>
+            <video controls playsinline preload="none" poster="../assets/la-bella-poster.webp" aria-labelledby="case-video-title">
+                <source src="../assets/la-bella-case.mp4" type="video/mp4">
+                <a href="../assets/la-bella-case.mp4" data-en="Open the La Bella Pizza video">Abrir o vídeo de La Bella Pizza</a>
+            </video>
+            <div class="case-walkthrough">
+                <h3 data-en="Video walkthrough">Percurso do vídeo</h3>
+                <ol>
+                    <li data-en="The demo opens the menu from the homepage and filters it to the Gourmet category.">A demonstração sai da página inicial, abre o cardápio e filtra a categoria Gourmet.</li>
+                    <li data-en="A large Burrata pizza is added to the cart, which shows R$98.90.">Uma Burrata grande é adicionada ao carrinho, que mostra R$ 98,90.</li>
+                    <li data-en="At checkout, the demo enters fictional delivery details and selects Pix. The video ends before WhatsApp opens.">No checkout, são preenchidos dados fictícios de entrega e selecionado o Pix. O vídeo termina antes de abrir o WhatsApp.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title" data-en="How it was built">Como foi feito</h2>
+            <p class="case-summary" data-en="La Bella Pizza needed clearer positioning and its own delivery channel after difficulties with iFood. I built a website with the pizzeria’s branding, menu and promotions, plus a flow for ordering directly through WhatsApp. Orders grew 6% in four weeks.">A La Bella Pizza precisava fortalecer seu posicionamento e criar um delivery próprio após problemas com o iFood. Criei um site com identidade da pizzaria, cardápio e promoções, além de um fluxo de pedido direto pelo WhatsApp. O número de pedidos cresceu 6% em quatro semanas.</p>
+            <dl>
+                <div><dt data-en="Stack">Tecnologias</dt><dd data-en="HTML, CSS and JavaScript.">HTML, CSS e JavaScript.</dd></div>
+                <div><dt data-en="Architecture">Arquitetura</dt><dd data-en="The website and menu have separate pages. The browser applies promotion rules and builds the WhatsApp order message.">O site e o cardápio têm páginas próprias. O navegador aplica as regras de promoção e monta a mensagem com o pedido para o WhatsApp.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://pizzarialabellapetropolis.com.br/" target="_blank" rel="noopener">
+                    <span data-en="Visit the La Bella Pizza website">Visitar o site da La Bella Pizza</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../idioma.js"></script>
+    <script defer src="../transicao.js"></script>
+</body>
+</html>

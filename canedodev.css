@@ -1,0 +1,505 @@
+﻿/* Use the Canedo Web styles first. The rules below fit the portfolio content into those components. */
+html {
+    scroll-behavior: auto !important;
+}
+
+.canedodev-home .hero-fundo,
+.canedodev-home .header,
+.canedodev-home .heroH1,
+.canedodev-home .heroP,
+.canedodev-home .hero-btn {
+    opacity: 1;
+}
+
+.canedodev-home .heroH1,
+.canedodev-home .heroP,
+.canedodev-home .hero-btn {
+    transform: none;
+}
+
+.canedodev-home .hero-content {
+    overflow: clip;
+}
+
+.canedodev-home div.header {
+    background: linear-gradient(to bottom, rgba(7, 9, 14, 0.34) 0%, rgba(7, 9, 14, 0.14) 54%, rgba(7, 9, 14, 0) 100%);
+    transition: background 0.3s ease;
+}
+
+.canedodev-home.is-scrolled div.header {
+    background: linear-gradient(to bottom, rgba(7, 9, 14, 0.56) 0%, rgba(7, 9, 14, 0.26) 54%, rgba(7, 9, 14, 0.06) 80%, rgba(7, 9, 14, 0) 100%);
+}
+
+/* Keep the fixed header visible if scrolling starts during the hero entrance. */
+.canedodev-home.is-scrolled .hero-fundo,
+.canedodev-home.is-scrolled div.header {
+    opacity: 1 !important;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.hero-actions a.btn {
+    margin: 0;
+}
+
+.header-dir .hamburguer {
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    min-height: 44px;
+}
+
+.nav-menu {
+    width: min(24rem, 100%);
+    justify-content: safe center;
+    gap: 18px;
+    padding: 76px 20px 28px;
+    background: #07090E;
+    color: #f4f5fa;
+    border-left-color: #f7499f50;
+    z-index: 1000;
+    transition: right 0.5s ease, opacity 0.4s ease;
+}
+
+.nav-menu .img-logo img {
+    width: 96px;
+    height: 96px;
+    border: 1px solid #f7499f80;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.nav-menu h3 {
+    max-width: 100%;
+    margin: 0;
+    color: inherit;
+    font: clamp(1.75rem, 9vw, 2.75rem)/1.1 'clash', sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.nav-menu h3 a {
+    color: inherit;
+}
+
+.nav-menu .nav-menu-close,
+.nav-menu ul li a {
+    min-height: 44px;
+    color: inherit;
+    background: #16101c;
+    border: 1px solid #f7499f80;
+    border-radius: 999px;
+}
+
+.nav-menu .nav-menu-close {
+    position: absolute;
+    inset-block-start: 16px;
+    inset-inline-end: 20px;
+    padding: 8px 14px;
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.nav-menu .nav-menu-close:hover {
+    border-color: #f7499f;
+}
+
+.nav-menu .btn-ink {
+    opacity: 0.25;
+}
+
+.case-illustration {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid rgba(234, 204, 218, 0.16);
+    border-radius: 14px;
+}
+
+.nav-menu.is-open {
+    right: 0;
+    opacity: 1;
+}
+
+.canedodev-home :focus-visible,
+.case-page :focus-visible {
+    outline: 2px solid #F7499F;
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: fixed;
+    left: 12px;
+    top: 12px;
+    transform: translateY(-150%);
+    z-index: 1010;
+    background: #07090E;
+    color: #eee;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+#sobre,
+#portfolio,
+.dev-section {
+    scroll-margin-top: clamp(66px, 9vw, 116px);
+}
+
+.dev-section .projetos-fundo {
+    padding-block: clamp(32px, 5vw, 68px) clamp(110px, 11vw, 180px);
+}
+
+.dev-section .projetos-titulo h2 {
+    font-size: clamp(40px, 6.25vw, 90px);
+    margin: 0 0 clamp(16px, 2.2vw, 32px);
+    line-height: 1.04;
+}
+
+.dev-section .projetos-titulo .seta {
+    vertical-align: middle;
+}
+
+.dev-project-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    align-items: stretch;
+}
+
+.dev-project,
+.dev-project.projeto-card--case {
+    position: relative;
+    height: auto;
+    min-width: 0;
+    aspect-ratio: 3 / 4;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #10121a;
+    overflow: hidden;
+}
+
+.dev-project a {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+.dev-project a:focus-visible {
+    outline: 2px solid #F7499F;
+    outline-offset: -2px;
+}
+
+.dev-project img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dev-project a:hover img {
+    transform: scale(1.035);
+}
+
+.dev-project .projeto-card-legenda {
+    position: absolute;
+    inset: auto 0 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 3px;
+    padding: clamp(36px, 5.2vw, 60px) clamp(11px, 1.35vw, 18px) clamp(10px, 1.2vw, 15px);
+    background: linear-gradient(
+        to top,
+        rgba(7, 9, 14, 0.92) 0%,
+        rgba(7, 9, 14, 0.64) 42%,
+        rgba(7, 9, 14, 0.18) 74%,
+        rgba(7, 9, 14, 0) 100%
+    );
+    pointer-events: none;
+}
+
+.dev-project .projeto-card-legenda strong {
+    color: #f8f9fc;
+    text-shadow: 0 2px 12px rgba(7, 9, 14, 0.65);
+}
+
+.dev-project .projeto-card-legenda > span {
+    color: rgba(242, 226, 235, 0.9);
+    text-shadow: 0 1px 8px rgba(7, 9, 14, 0.72);
+}
+
+.dev-project-status {
+    position: absolute;
+    inset: 10px 10px auto auto;
+    z-index: 2;
+    padding: 5px 10px;
+    border: 1px solid rgba(247, 73, 159, 0.72);
+    border-radius: 999px;
+    background: rgba(7, 9, 14, 0.9);
+    color: #ffd7ea;
+    font-size: 0.67rem;
+    line-height: 1.25;
+}
+
+.dev-flow .list-child a {
+    color: inherit;
+}
+
+.dev-flow .list-child a:focus-visible,
+.dev-flow .contato a:focus-visible {
+    outline: 2px solid #f7499f;
+    outline-offset: 4px;
+}
+
+.dev-flow:not(.is-pinned),
+.dev-flow:not(.is-pinned) .servicos {
+    height: auto;
+    overflow: visible;
+}
+
+.dev-flow:not(.is-pinned) .content {
+    align-items: start;
+    gap: clamp(16px, 5vw, 60px);
+}
+
+.dev-flow:not(.is-pinned) .fill {
+    display: none;
+}
+
+.dev-flow:not(.is-pinned) .right {
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 0;
+}
+
+.dev-flow:not(.is-pinned) .slide {
+    position: static;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    margin-top: 0;
+    scroll-margin-top: 85px;
+}
+
+.dev-flow:not(.is-pinned) .contato {
+    position: relative;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .canedodev-home div.header {
+        padding-bottom: 28px;
+    }
+
+    .nav-menu {
+        width: 100%;
+    }
+
+    .dev-project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .dev-project .projeto-card-legenda {
+        padding: 28px 9px 9px;
+    }
+
+    .dev-project .projeto-card-legenda strong {
+        font-size: clamp(0.84rem, 3.6vw, 1.1rem);
+    }
+
+    .dev-flow.is-pinned .servicos-titulo {
+        margin-block-start: 96px;
+    }
+
+    .dev-flow:not(.is-pinned) .content {
+        align-items: center;
+    }
+
+    .dev-flow .slide {
+        margin-inline: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-menu {
+        transition: none;
+    }
+
+    .canedodev-home .hero-fundo::before,
+    .canedodev-home .contato-fundo::before {
+        animation: none;
+    }
+}
+
+.header-dir {
+    gap: clamp(8px, 1.5vw, 20px);
+}
+
+.language-toggle {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+    min-height: 36px;
+    padding: 4px 10px;
+    font: 0.72rem 'Zalando Sans Expanded', sans-serif;
+    color: #c5b7c0;
+    border: 1px solid rgba(247, 73, 159, 0.45);
+    border-radius: 999px;
+    background: rgba(14, 10, 18, 0.78);
+    backdrop-filter: blur(8px);
+    cursor: pointer;
+}
+
+.language-toggle[hidden] {
+    display: none;
+}
+
+html[lang="pt-BR"] .language-pt,
+html[lang="en"] .language-en {
+    color: #fff;
+    font-weight: 700;
+}
+
+.language-toggle:hover {
+    border-color: #F7499F;
+}
+
+/* Page transition curtain with wavy glowing rim (matches hero arc aesthetics) */
+.page-curtain-stage {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.page-curtain {
+    --wave-h: clamp(64px, 10vw, 136px);
+    position: absolute;
+    inset-inline: 0;
+    top: calc(var(--wave-h) * -1);
+    height: calc(100dvh + var(--wave-h) * 2);
+    display: flex;
+    flex-direction: column;
+    transform: translate3d(0, 100%, 0);
+    pointer-events: none;
+    will-change: transform;
+}
+
+.page-curtain__wave {
+    display: block;
+    width: 100%;
+    height: var(--wave-h);
+    flex: 0 0 auto;
+    overflow: visible;
+}
+
+.page-curtain__wave--top {
+    margin-bottom: -1px;
+}
+
+.page-curtain__wave--bottom {
+    margin-top: -1px;
+}
+
+.page-curtain__fill {
+    fill: #07090e;
+}
+
+.page-curtain__rim {
+    fill: none;
+    stroke-width: 4;
+    vector-effect: non-scaling-stroke;
+    filter: drop-shadow(0 0 12px rgba(247, 73, 159, 0.85)) drop-shadow(0 0 28px rgba(152, 25, 92, 0.65));
+}
+
+.page-curtain__body {
+    flex: 1 1 auto;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(247, 73, 159, 0.24), rgba(62, 5, 36, 0.14) 42%, transparent 72%),
+        radial-gradient(ellipse at 50% 100%, rgba(190, 39, 117, 0.2), transparent 64%),
+        #07090e;
+}
+
+.page-curtain__label {
+    font: clamp(1.35rem, 3vw, 2.25rem)/1 'clash', sans-serif;
+    letter-spacing: 0.04em;
+    color: #f4f5fa;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.22s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.page-curtain.is-entering {
+    transition: transform 0.48s cubic-bezier(0.76, 0, 0.24, 1);
+    transform: translate3d(0, 0, 0);
+    pointer-events: auto;
+}
+
+.page-curtain.is-entering .page-curtain__label,
+.page-curtain.is-covered .page-curtain__label {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.page-curtain.is-covered {
+    transform: translate3d(0, 0, 0);
+    pointer-events: auto;
+}
+
+.page-curtain.is-leaving {
+    transition: transform 0.56s cubic-bezier(0.76, 0, 0.24, 1);
+    transform: translate3d(0, -100%, 0);
+    pointer-events: none;
+}
+
+.page-curtain.is-leaving .page-curtain__label {
+    opacity: 0;
+    transform: translateY(-12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-curtain-stage,
+    .page-curtain {
+        display: none !important;
+    }
+}
+.about-enzo{position:relative;isolation:isolate;overflow:clip;width:100%;padding:clamp(5rem,10vw,10rem) clamp(1.2rem,5vw,6rem) clamp(4rem,8vw,8rem);background:#07090e;color:#f5f2f6}.about-kicker{font-size:.78rem;letter-spacing:.16em;color:#f16aab}.about-title,.about-name{font-family:clash,sans-serif;font-weight:500;letter-spacing:-.055em;line-height:.82}.about-title{position:relative;z-index:2;margin:2rem 0 0;font-size:clamp(3.2rem,12.5vw,12rem);white-space:nowrap}.about-portrait{position:relative;width:min(45vw,460px);aspect-ratio:3/4;margin:-1.5vw auto 0;overflow:hidden;background:#17171a}.about-portrait>img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}.about-shutters{position:absolute;inset:0;pointer-events:none}.about-shutter{position:absolute;left:0;width:100%;height:8.34%;background-image:url('assets/img/canedo-portrait.jpg');background-size:100% 1200%;background-repeat:no-repeat;filter:grayscale(1);transition:transform .25s ease-out}.about-hint{text-align:center;margin:.8rem 0 0;font-size:.68rem;letter-spacing:.16em;color:#aaa}.about-name{position:relative;z-index:2;text-align:center;margin:0;font-size:clamp(3rem,12vw,11rem);color:rgba(248,242,247,.9);mix-blend-mode:screen}.about-copy{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,8vw,9rem);max-width:1180px;margin:clamp(3rem,7vw,7rem) auto 0}.about-lead{font-size:clamp(1.15rem,2.1vw,2rem);line-height:1.42}.about-details{font-size:1rem;line-height:1.7;color:#c5c0ca}.about-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}.about-actions .btn{border-radius:999px;border:1px solid #f16aab;padding:.8rem 1.15rem;color:#fff}@media(max-width:640px){.about-enzo{padding:5rem 1.15rem 4rem}.about-title{font-size:clamp(2.6rem,11.5vw,5rem)}.about-portrait{width:min(76vw,360px);margin-top:-.5rem}.about-name{font-size:clamp(2.8rem,12vw,5.2rem)}.about-copy{grid-template-columns:1fr;gap:1rem;margin-top:2.5rem}}@media(prefers-reduced-motion:reduce){.about-shutter{transition:none}}
+
+@media(max-width:640px){.about-enzo.is-english .about-title,.about-enzo.is-english .about-title{font-size:clamp(1.25rem,5.2vw,3.1rem);letter-spacing:-.065em}}
+
+html,body{overflow-x:clip}
+
+.about-portrait>img{opacity:0}.about-shutter{will-change:transform}.about-name{position:absolute;inset-inline:0;bottom:-.05em;margin:0;pointer-events:none}.about-portrait{isolation:isolate}.about-portrait .about-shutters{z-index:1}.about-portrait .about-name{z-index:2}
+@media(max-width:640px){.about-enzo.is-english .about-title{font-size:clamp(1.25rem,5.2vw,3.1rem);letter-spacing:-.065em}}
+
+
+@media(min-width:641px){.about-enzo.is-english .about-title{font-size:clamp(3rem,6.5vw,6rem);letter-spacing:-.065em}}
+
+
