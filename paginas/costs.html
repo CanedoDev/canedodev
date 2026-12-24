@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <script src="../curtain-arrive.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="Costs: gerenciamento de projetos e orçamento em React.js." data-en-content="Costs: project and budget management in React.js.">
+    <title>Costs | CanedoDev</title>
+    <link rel="icon" href="../assets/img/canedo-portrait.jpg" type="image/jpeg">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../canedodev.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
+</head>
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Portfólio" data-en-aria="Portfolio">
+            <a class="btn case-back-btn" href="../index.html#portfolio">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-en="Back to portfolio">Voltar ao portifólio</span>
+            </a>
+            <button type="button" class="language-toggle" aria-label="Alternar para inglês" hidden>
+                <span class="language-pt" aria-hidden="true">PT</span><span aria-hidden="true">/</span><span class="language-en" aria-hidden="true">EN</span>
+            </button>
+        </nav>
+
+        <header class="case-intro">
+            <p class="case-category" data-en="Budget management">Gestão de orçamento</p>
+            <h1>Costs</h1>
+            <p class="case-summary" data-en="An app to plan projects, set each budget and track service costs without letting the total go over the limit.">Aplicação para planejar projetos, definir o orçamento de cada um e acompanhar os custos dos serviços, sem deixar o total passar do limite.</p>
+        </header>
+
+        <section class="case-visuals" aria-label="Tela inicial do Costs" data-en-aria="Costs home screen" style="grid-template-columns:minmax(0,1fr)">
+            <img class="case-visual" src="../assets/img/costs-tela-inicial.webp" width="1200" height="800" alt="Tela inicial do Costs com a chamada para criar projetos." data-en-alt="Costs home screen with a call to create projects.">
+        </section>
+
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title" data-en="How it was built">Como foi feito</h2>
+            <p class="case-summary" data-en="Users create a project with a name, budget and category, edit it and add or remove services. For each service the app adds up the cost and warns when the budget would be exceeded.">O usuário cria um projeto com nome, orçamento e categoria, edita as informações e adiciona ou remove serviços. A cada serviço, a aplicação soma o custo e avisa quando o orçamento seria ultrapassado.</p>
+            <dl>
+                <div><dt data-en="Technologies">Tecnologias</dt><dd data-en="React.js, React Router, CSS Modules, React Icons, UUID and JSON Server.">React.js, React Router, CSS Modules, React Icons, UUID e JSON Server.</dd></div>
+                <div><dt data-en="Architecture">Arquitetura</dt><dd data-en="A component-based React.js interface consuming a REST API simulated by JSON Server.">Interface em componentes React.js consumindo uma API REST simulada pelo JSON Server.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://github.com/CanedoDev/projeto-react---costs" target="_blank" rel="noopener">
+                    <span data-en="View code on GitHub">Ver código no GitHub</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../idioma.js"></script>
+    <script defer src="../transicao.js"></script>
+</body>
+</html>

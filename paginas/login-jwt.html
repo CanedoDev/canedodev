@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <script src="../curtain-arrive.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#07090E">
+    <meta name="description" content="Login JWT: autenticação full stack com React.js, Node.js, Express.js, Prisma ORM e MongoDB." data-en-content="Login JWT: full-stack authentication with React.js, Node.js, Express.js, Prisma ORM and MongoDB.">
+    <title>Login JWT | CanedoDev</title>
+    <link rel="icon" href="../assets/img/canedo-portrait.jpg" type="image/jpeg">
+    <link rel="preload" href="../assets/fonts/clash-display-font-1768824553-0/ClashDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../canedodev.css">
+    <link rel="stylesheet" href="cases.css">
+    <link rel="preload" as="style" href="https://unpkg.com/kursor/dist/kursor.css" onload="this.rel='stylesheet'">
+    <script src="https://unpkg.com/kursor/dist/kursor.js" defer></script>
+</head>
+<body class="case-page">
+    <main class="case-shell">
+        <nav class="case-topbar" aria-label="Portfólio" data-en-aria="Portfolio">
+            <a class="btn case-back-btn" href="../index.html#portfolio">
+                <svg class="case-btn-arrow case-btn-arrow--back" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-en="Back to portfolio">Voltar ao portifólio</span>
+            </a>
+            <button type="button" class="language-toggle" aria-label="Alternar para inglês" hidden>
+                <span class="language-pt" aria-hidden="true">PT</span><span aria-hidden="true">/</span><span class="language-en" aria-hidden="true">EN</span>
+            </button>
+        </nav>
+
+        <header class="case-intro">
+            <p class="case-category" data-en="Full-stack authentication">Autenticação full stack</p>
+            <h1>Login JWT</h1>
+            <p class="case-summary" data-en="A full-stack authentication app with registration, login, a JWT (JSON Web Token) session and a members area. Forms validate input and show feedback for each action.">Aplicação full stack de autenticação, com cadastro, login, sessão com JWT (JSON Web Token) e uma área de membros. Formulários validam os dados e mostram o retorno de cada ação.</p>
+        </header>
+
+        <section class="case-visuals" aria-label="Tela inicial do Login JWT" data-en-aria="Login JWT home screen" style="grid-template-columns:minmax(0,1fr)">
+            <img class="case-visual" src="../assets/img/login-jwt-tela-inicial.webp" width="1200" height="800" alt="Tela inicial com os campos de e-mail e senha e os acessos para entrar ou se cadastrar." data-en-alt="Home screen with email and password fields and links to sign in or register.">
+        </section>
+
+        <section class="case-details" aria-labelledby="case-details-title">
+            <h2 id="case-details-title" data-en="How it was built">Como foi feito</h2>
+            <p class="case-summary" data-en="The React.js front end sends data to an Express.js API. The API validates it, stores users in MongoDB through Prisma ORM and keeps only the password hash. On login it issues a token valid for one day, which the browser uses to open the members area until sign-out.">O front-end em React.js envia os dados para uma API em Express.js. A API valida as informações, grava os usuários no MongoDB por meio do Prisma ORM e guarda somente o hash da senha. No login, ela emite um token válido por um dia, que o navegador usa para liberar a área de membros até a saída da conta.</p>
+            <dl>
+                <div><dt data-en="Technologies">Tecnologias</dt><dd data-en="React.js, Vite, React Router, Tailwind CSS, Axios, Node.js, Express.js, Prisma ORM, MongoDB, bcrypt and JWT (JSON Web Token).">React.js, Vite, React Router, Tailwind CSS, Axios, Node.js, Express.js, Prisma ORM, MongoDB, bcrypt e JWT (JSON Web Token).</dd></div>
+                <div><dt data-en="Architecture">Arquitetura</dt><dd data-en="Separate front end and back end: a React.js interface with its own routes and a Node.js REST API with registration and login endpoints.">Front-end e back-end separados: interface em React.js com rotas próprias e API REST em Node.js com rotas de cadastro e login.</dd></div>
+            </dl>
+            <div class="case-actions">
+                <a class="btn btn-port" href="https://github.com/CanedoDev/login-jwt-node-react-mongodb" target="_blank" rel="noopener">
+                    <span data-en="View code on GitHub">Ver código no GitHub</span>
+                    <svg class="case-btn-arrow case-btn-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script defer src="../idioma.js"></script>
+    <script defer src="../transicao.js"></script>
+</body>
+</html>

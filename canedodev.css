@@ -178,6 +178,11 @@ html {
     outline-offset: 3px;
 }
 
+/* Seções recebem foco só para a navegação por âncora; o contorno virava um risco rosa de ponta a ponta. */
+.canedodev-home :is(header, section, div)[tabindex="-1"]:focus-visible {
+    outline: none;
+}
+
 .skip-link {
     position: fixed;
     left: 12px;
