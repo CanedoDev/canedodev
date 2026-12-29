@@ -45,6 +45,8 @@ document.addEventListener('DOMContentLoaded', () => {
     toggleMenu(false);
     if (link.getAttribute('href').startsWith('#')) {
       document.getElementById(link.hash.slice(1))?.focus({ preventScroll: true });
+    } else if (link.hasAttribute('download')) {
+      menuButton.focus({ preventScroll: true });
     }
   });
 
